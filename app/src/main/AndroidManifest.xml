@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.premier.p2p">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity android:name=".SplashScreen">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".signin.SignInActivity" />
+        <activity android:name=".signup.SignUpActivity" />
+        <activity android:name=".MainActivity" />
+        <activity
+            android:name=".nav_drawer.Main_Nav"
+            android:label="@string/title_activity_main__nav"
+            android:theme="@style/AppTheme" />
+        <activity android:name=".nav_drawer.full_registration.Registration_Step2" />
+        <activity android:name=".nav_drawer.full_registration.Registration_Step3" />
+        <activity android:name=".nav_drawer.full_registration.Registration_Step4" />
+        <activity
+            android:name=".nav_drawer.loan_offers.LoanOfferDetails"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".nav_drawer.notification.NotificationDetails"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".admin.AdminHomeActivity"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".admin.member_list.Member_List"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".admin.member_list.Member_Details"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".admin.member_list.Company_Details"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".admin.member_list.MemberFullDetails"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".admin.member_list.Passport_Info"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".admin.member_list.Bank_Full_Details"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".admin.general_members.General_Members"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".admin.all_loans.All_Loans"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".admin.all_loans.Loan_Details"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".admin.current_loan.Current_Loan"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".admin.search.Search_Activity"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".admin.search.SearchResultActivity"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".nav_drawer.share.AddShare"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".nav_drawer.share.ShareInfo"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".nav_drawer.share.my_share.My_Share"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".nav_drawer.share.my_share.My_Share_List"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".nav_drawer.share.my_share.Sub_Share_List"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".nav_drawer.share.my_share.Sub_Share_Details"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".company.CompanyHome"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".nav_drawer.share.my_share.Share_Month"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".admin.share_info.Share_Info"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".admin.current_share.Admin_Current_Share"
+            android:theme="@style/AppThemeActionBar" />
+        <activity
+            android:name=".company.CompanyCurrentShare"
+            android:theme="@style/AppThemeActionBar" />
+        <activity android:name=".signup.CompanySignUp"/>
+
+        <activity android:name=".admin.company_request.Company_Request"
+            android:theme="@style/AppThemeActionBar" />
+        <activity android:name=".admin.company_request.Company_Details"
+            android:theme="@style/AppThemeActionBar" />
+
+        <!-- Register MyService -->
+        <service
+            android:name=".sample_bc.MyService"
+            android:enabled="true" />
+
+        <!-- Register BroadCase Receiver -->
+
+
+    </application>
+
+</manifest>

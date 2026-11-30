@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:background="#223"
+    android:id="@+id/relative_list"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:padding="5dp"
+        android:id="@+id/list_icon"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:src="@drawable/share_icon"/>
+
+    <TextView
+        android:id="@+id/txtCurrentSubShareId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginLeft="16dp"
+        android:layout_toRightOf="@id/list_icon"
+        android:paddingTop="10dp"
+        android:text="Sub Share ID"
+        android:textAlignment="textStart"
+        android:textColor="#fff"
+        android:textSize="15dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txtShareAmount"
+        android:layout_width="wrap_content"
+        android:layout_height="20dp"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:text="Amount"
+        android:textAlignment="viewStart"
+        android:textAppearance="?android:attr/textAppearanceSmall"
+        android:textColor="#fff"
+        android:layout_below="@+id/txtCurrentSubShareId"
+        android:layout_alignStart="@+id/txtCurrentSubShareId" />
+
+    <TextView
+        android:id="@+id/txtShareQuantity"
+        android:layout_width="wrap_content"
+        android:layout_height="25dp"
+        android:textColor="#fff"
+        android:layout_alignStart="@+id/txtShareAmount"
+        android:layout_below="@+id/txtShareAmount"
+        android:text="No of share" />
+
+    <ImageView
+        android:id="@+id/imageStatus"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_alignParentEnd="true"
+        android:layout_marginRight="10dp"
+        android:layout_below="@+id/txtCurrentSubShareId"
+        android:src="@drawable/right_arrow" />
+</RelativeLayout>

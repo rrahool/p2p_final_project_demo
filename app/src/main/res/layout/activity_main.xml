@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bgimage">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bgtrans">
+
+        <customfonts.MyTextView
+            android:id="@+id/signup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentStart="true"
+            android:layout_marginBottom="10dp"
+            android:background="?attr/selectableItemBackground"
+
+            android:gravity="center"
+            android:text="SIGN UP"
+            android:textColor="#54abee"
+            android:textSize="23sp" />
+
+
+        <customfonts.MyTextView
+            android:id="@+id/btnBankNext"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentStart="true"
+            android:layout_marginBottom="47dp"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center"
+            android:text="SIGN IN"
+            android:textColor="#54abee"
+            android:textSize="25sp" />
+
+
+        <customfonts.MyTextView
+            android:id="@+id/ozzon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="P2P"
+            android:textColor="#ffffff"
+            android:textSize="40dp" />
+
+
+        <customfonts.MyTextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_above="@id/btnBankNext"
+            android:gravity="center"
+            android:paddingBottom="16dp"
+            android:text="Already have an account?"
+            android:textColor="#c4c5c9"
+            android:textSize="16dp" />
+
+        <ImageView
+            android:id="@+id/imageView3"
+            android:layout_width="200dp"
+            android:layout_height="200sp"
+            android:layout_above="@+id/ozzon"
+            android:layout_alignParentStart="true"
+            android:layout_marginBottom="12dp"
+            android:layout_marginStart="81dp"
+            app:srcCompat="@drawable/p2p_logo" />
+
+
+    </RelativeLayout>
+
+
+</FrameLayout>

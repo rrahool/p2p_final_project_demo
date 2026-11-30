@@ -1,0 +1,301 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:background="@drawable/bgimage"
+
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:background="@drawable/transparentimage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:scrollbars="none"
+            android:id="@+id/scrollView2">
+
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="20dp">
+
+
+                <Button
+                    android:id="@+id/btnMyShare"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="20dp"
+                    android:background="@drawable/rect"
+                    android:text="My Share"
+                    android:textColor="#fff"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+
+                <LinearLayout
+                    android:id="@+id/share1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/btnMyShare"
+                    android:orientation="horizontal"
+                    android:weightSum="4">
+
+                    <customfonts.MyEditText
+
+                        android:id="@+id/txtAmount1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="22dp"
+                        android:layout_marginRight="35dp"
+                        android:layout_weight="2"
+
+                        android:hint="Amount"
+                        android:inputType="number"
+                        android:padding="16dp"
+                        android:textColor="#ADCCE2"
+                        android:textColorHint="#ADCCE2"
+                        android:textSize="16dp" />
+
+
+                    <customfonts.MyEditText
+
+                        android:id="@+id/txtShareNo1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="22dp"
+                        android:layout_marginRight="35dp"
+                        android:layout_weight="2"
+
+                        android:hint="Share No"
+                        android:inputType="number"
+                        android:padding="16dp"
+                        android:textColor="#ADCCE2"
+                        android:textColorHint="#ADCCE2"
+                        android:textSize="16dp" />
+
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:id="@+id/share2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/share1"
+                    android:orientation="horizontal"
+                    android:weightSum="4">
+
+                    <customfonts.MyEditText
+
+                        android:id="@+id/txtAmount2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="22dp"
+                        android:layout_marginRight="35dp"
+                        android:layout_weight="2"
+
+                        android:hint="Amount"
+                        android:inputType="number"
+                        android:padding="16dp"
+                        android:textColor="#ADCCE2"
+                        android:textColorHint="#ADCCE2"
+                        android:textSize="16dp" />
+
+
+                    <customfonts.MyEditText
+
+                        android:id="@+id/txtShareNo2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="22dp"
+                        android:layout_marginRight="35dp"
+                        android:layout_weight="2"
+
+                        android:hint="Share No"
+                        android:inputType="number"
+                        android:padding="16dp"
+                        android:textColor="#ADCCE2"
+                        android:textColorHint="#ADCCE2"
+                        android:textSize="16dp" />
+
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:id="@+id/share3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/share2"
+                    android:orientation="horizontal"
+                    android:weightSum="4">
+
+                    <customfonts.MyEditText
+
+                        android:id="@+id/txtAmount3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="22dp"
+                        android:layout_marginRight="35dp"
+                        android:layout_weight="2"
+
+                        android:hint="Amount"
+                        android:inputType="number"
+                        android:padding="16dp"
+                        android:textColor="#ADCCE2"
+                        android:textColorHint="#ADCCE2"
+                        android:textSize="16dp" />
+
+
+                    <customfonts.MyEditText
+
+                        android:id="@+id/txtShareNo3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="22dp"
+                        android:layout_marginRight="35dp"
+                        android:layout_weight="2"
+
+                        android:hint="Share No"
+                        android:inputType="number"
+                        android:padding="16dp"
+                        android:textColor="#ADCCE2"
+                        android:textColorHint="#ADCCE2"
+                        android:textSize="16dp" />
+
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:id="@+id/share4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/share3"
+                    android:orientation="horizontal"
+                    android:weightSum="4">
+
+                    <customfonts.MyEditText
+
+                        android:id="@+id/txtAmount4"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="22dp"
+                        android:layout_marginRight="35dp"
+                        android:layout_weight="2"
+
+                        android:hint="Amount"
+                        android:inputType="number"
+                        android:padding="16dp"
+                        android:textColor="#ADCCE2"
+                        android:textColorHint="#ADCCE2"
+                        android:textSize="16dp" />
+
+
+                    <customfonts.MyEditText
+
+                        android:id="@+id/txtShareNo4"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="22dp"
+                        android:layout_marginRight="35dp"
+                        android:layout_weight="2"
+
+                        android:hint="Share No"
+                        android:inputType="number"
+                        android:padding="16dp"
+                        android:textColor="#ADCCE2"
+                        android:textColorHint="#ADCCE2"
+                        android:textSize="16dp" />
+
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:id="@+id/share5"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/share4"
+                    android:orientation="horizontal"
+                    android:weightSum="4">
+
+                    <customfonts.MyEditText
+
+                        android:id="@+id/txtAmount5"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="22dp"
+                        android:layout_marginRight="35dp"
+                        android:layout_weight="2"
+
+                        android:hint="Amount"
+                        android:inputType="number"
+                        android:padding="16dp"
+                        android:textColor="#ADCCE2"
+                        android:textColorHint="#ADCCE2"
+                        android:textSize="16dp" />
+
+
+                    <customfonts.MyEditText
+
+                        android:id="@+id/txtShareNo5"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="22dp"
+                        android:layout_marginRight="35dp"
+                        android:layout_weight="2"
+                        android:hint="Share No"
+                        android:inputType="number"
+                        android:padding="16dp"
+                        android:textColor="#ADCCE2"
+                        android:textColorHint="#ADCCE2"
+                        android:textSize="16dp" />
+
+
+                </LinearLayout>
+
+            </RelativeLayout>
+
+        </ScrollView>
+
+
+        <Button
+            android:id="@+id/btnSubmit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rect"
+            android:text="Submit"
+            android:textColor="#fff"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="26dp" />
+
+        <Button
+            android:id="@+id/btnAdd"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="20dp"
+            android:padding="10dp"
+            android:layout_alignParentRight="true"
+            android:background="@drawable/rect1"
+            android:text="Add More"
+            android:textColor="#fff"
+            android:textSize="20sp"
+            android:layout_above="@id/btnSubmit"
+            android:textStyle="bold" />
+
+
+    </RelativeLayout>
+
+</FrameLayout>

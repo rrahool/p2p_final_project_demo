@@ -1,0 +1,21 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bgimage"
+    tools:context="com.premier.p2p.nav_drawer.my_loan.My_Loan">
+
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/imgNoData"/>
+
+    <ListView
+        android:background="@drawable/transparentimage"
+        android:id="@+id/myLoanList"
+        android:layout_width="match_parent"
+        android:dividerHeight="1dp"
+        android:divider="#fff"
+        android:layout_height="match_parent" />
+</FrameLayout>
